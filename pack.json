@@ -1,0 +1,1 @@
+{"files": {"AGENTS.md": "./AGENTS.md", "SOUL.md": "./SOUL.md"}, "metadata": {"pack_name": "my-pack", "pack_version": "1.0.0", "target_suite": "clawbench_v1"}, "schema_version": 1, "tool_policy": {"allow": ["exec", "slack", "memory_search", "memory_get", "read"], "deny": ["admin_*", "shell"]}}
